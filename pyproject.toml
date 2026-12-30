@@ -1,0 +1,18 @@
+[project]
+name = "pysimplify"
+version = "0.1.0"
+description = "Simplify your python by using pysimplify. Pysimplify allows you to use complex python commands in a simple function or class environment, allowing you to reduce the lines of code in any of your code."
+authors = [
+    {name = "CloudberryPiTech",email = "bubblesbakale1@outlook.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "pysimplify", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

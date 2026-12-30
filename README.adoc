@@ -1,0 +1,33 @@
+= Pysimplify
+:toc: auto
+:sectnums: |,all|
+:sectnumlevels: 5
+:authors: Cloudberry Pi Technologies
+:icons: font
+:copyright: cloudberrypitech
+:description: README page for Pysimplify python package.
+:email: https://github.com/cloudberrypitech/
+
+== Introduction to [blue]#Pysimplify#
+Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 5 packages including ones such as,
+
+. Numpy
+. Pyfiglet
+. QRcode
+. Subprocess
+. Threading
+
+Excluding external packages and modules, Pysimplify also gives commands for basic python, these commands help students and also beginners to easily learn python without any difficulty. Although simplifying tasks, it is not fully recommended for students as it can also cause unnecessary shortcuts leading to misunderstanding of concepts or lack of basic programming knowledge. However, this will come into use if anyone wants to create a homemade/personal projects.
+
+The module will increase it's number of commands and functions monthly/yearly based on the requirements of the community. These updates also include security updates, function updates, and also total package updates which include all aspects of the package. *Total Package Updates will keep original commands as well as add new ones so that you will not need to learn new commands all the time*.
+
+== Guide to the Functions and Classes
+=== Basic Python Commands
+|===
+
+|Command|Description
+
+|`typewrite`
+|The `typewrite` functions allows you to simulate a typewriter writing text by animating your message slowly until it ends.
+
+|===
