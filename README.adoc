@@ -11,11 +11,12 @@
 == Introduction to [blue]#Pysimplify#
 Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 5 packages including ones such as,
 
-. Numpy
+. Numpy (prebuilt in python)
+. Turtle (prebuilt in python)
 . Pyfiglet
 . QRcode
-. Subprocess
-. Threading
+. Subprocess (prebuilt in python)
+. Threading (prebuilt in python)
 
 Excluding external packages and modules, Pysimplify also gives commands for basic python, these commands help students and also beginners to easily learn python without any difficulty. Although simplifying tasks, it is not fully recommended for students as it can also cause unnecessary shortcuts leading to misunderstanding of concepts or lack of basic programming knowledge. However, this will come into use if anyone wants to create a homemade/personal projects.
 

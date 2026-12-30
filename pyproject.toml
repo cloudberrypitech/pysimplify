@@ -5,9 +5,11 @@ description = "Simplify your python by using pysimplify. Pysimplify allows you t
 authors = [
     {name = "CloudberryPiTech",email = "bubblesbakale1@outlook.com"}
 ]
-readme = "README.md"
+readme = "README.adoc"
 requires-python = ">=3.14"
 dependencies = [
+    "qrcode (>=8.3.1,<9.0.0)",
+    "pyfiglet (>=1.0.4,<2.0.0)"
 ]
 
 [tool.poetry]
