@@ -9,7 +9,8 @@ readme = "README.adoc"
 requires-python = ">=3.14"
 dependencies = [
     "qrcode (>=8.3.1,<9.0.0)",
-    "pyfiglet (>=1.0.4,<2.0.0)"
+    "pyfiglet (>=1.0.4,<2.0.0)",
+    "pyttsx3 (>=2.99,<3.0)"
 ]
 
 [tool.poetry]
