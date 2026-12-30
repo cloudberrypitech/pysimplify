@@ -7,6 +7,7 @@
 :copyright: cloudberrypitech
 :description: README page for Pysimplify python package.
 :email: https://github.com/cloudberrypitech/
+:hardbreaks-option:
 
 == Introduction to [blue]#Pysimplify#
 Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 5 packages including ones such as,
@@ -22,13 +23,14 @@ Excluding external packages and modules, Pysimplify also gives commands for basi
 
 The module will increase it's number of commands and functions monthly/yearly based on the requirements of the community. These updates also include security updates, function updates, and also total package updates which include all aspects of the package. *Total Package Updates will keep original commands as well as add new ones so that you will not need to learn new commands all the time*.
 
-== Guide to the Functions and Classes
-=== Basic Python Commands
-|===
+== Basic Python Functions
+=== `typewrite()` Function
+The `typewrite` function allows you to simulate a typewriter typing a message. The function has 2 parameters, which are `message` and `duration` which is preset to a standard of 0.01 seconds.
+Here's a program which will print `hello world` on your terminal,
 
-|Command|Description
-
-|`typewrite`
-|The `typewrite` functions allows you to simulate a typewriter writing text by animating your message slowly until it ends.
-
-|===
+[source, python]
+====
+from pysimplify import typewrite
+typewrite("Hello World") # Print with Standard Duration
+typewrite("Hello World", 0.12) # Print with a specified duration
+====
