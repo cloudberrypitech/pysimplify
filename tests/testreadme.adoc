@@ -1,0 +1,509 @@
+= Pysimplify
+:toc: auto
+:sectnums:
+:sectnumlevels: 5
+:authors: Cloudberry Pi Technologies
+:icons: font
+:copyright: cloudberrypitech
+:description: README page for Pysimplify Python package.
+:email: https://github.com/cloudberrypitech/
+:hardbreaks-option:
+:nofooter:
+:nofootnotes:
+
+== Introduction to [blue]#Pysimplify#
+
+Pysimplify is a *Python code simplification system* that allows you to reduce the number of lines of code in your Python files. Although the module does not include every aspect of Python code snippets and scripts, it does include a collection of built-in Python modules and external packages, including:
+
+. Platform (built-in Python module)
+. NumPy (external package)
+. Turtle (built-in Python module)
+. Pyfiglet (external package)
+. QRCode (external package)
+. Subprocess (built-in Python module)
+. Threading (built-in Python module)
+
+Apart from external packages and modules, Pysimplify also provides commands for basic Python operations. These commands help students and beginners learn Python without unnecessary complexity.
+
+Although Pysimplify simplifies programming tasks, it is not fully recommended as a replacement for learning Python fundamentals. Using shortcuts excessively can lead to misunderstandings of programming concepts or a lack of basic programming knowledge.
+
+However, Pysimplify can be particularly useful when developing homemade, experimental, educational, and personal projects.
+
+The module will increase its number of commands and functions periodically based on community requirements. These updates will include security updates, function updates, and complete package updates.
+
+*Total Package Updates will retain original commands while introducing new ones, ensuring that users do not need to relearn existing commands whenever the package is updated.*
+
+== Installation
+
+Pysimplify can be installed using Python's package manager, pip.
+
+[source,bash]
+----
+pip install pysimplify
+----
+
+To upgrade an existing installation to the latest available version:
+
+[source,bash]
+----
+pip install --upgrade pysimplify
+----
+
+To verify that the package has been installed successfully:
+
+[source,python]
+----
+import pysimplify
+
+print("Pysimplify installed successfully!")
+----
+
+[NOTE]
+====
+Make sure that Python and pip are installed and configured correctly before installing Pysimplify.
+====
+
+=== Dependencies
+
+Pysimplify uses a combination of built-in Python modules and external packages.
+
+Built-in modules generally do not require separate installation. External dependencies may need to be installed separately depending on the package configuration.
+
+[source,bash]
+----
+pip install numpy pyfiglet qrcode[pil]
+----
+
+== Basic Python Functions
+
+=== `typewrite()` Function
+
+The `typewrite()` function allows you to simulate a typewriter typing a message.
+
+The function has two parameters:
+
+* `message`: The text that should be displayed.
+* `duration`: The time delay between characters, preset to 0.01 seconds.
+
+Here's a program which will print `Hello World` on your terminal:
+
+[source,python]
+----
+from pysimplify import typewrite
+
+typewrite("Hello World")       # Print with standard duration
+typewrite("Hello World", 0.12) # Print with specified duration
+----
+
+[NOTE]
+====
+The duration parameter controls the delay between individual characters. A higher value produces slower typing.
+====
+
+=== `ifelse()` Function
+
+The `ifelse()` function allows you to execute an if-else operation without writing multiple lines of conditional statements.
+
+The function has three parameters:
+
+* `if`: The function to execute when the requirement is True.
+* `else`: The function to execute when the requirement is False.
+* `requirement`: The Boolean condition used to determine which function should execute.
+
+You should store your requirement in a separate variable before passing it to the function.
+
+Here is a simple function printing True and False for numerical values:
+
+[source,python]
+----
+from pysimplify import ifelse
+
+def true():
+    print("True")
+
+def false():
+    print("False")
+
+req = 1 < 2
+ifelse(true, false, req)  # Print "True"
+
+req = 1 > 2
+ifelse(true, false, req)  # Print "False"
+----
+
+[IMPORTANT]
+====
+Both the `if` and `else` arguments should be callable functions rather than the results of calling those functions.
+====
+
+=== `name_main()` Function
+
+The `name_main()` function allows you to create a simplified equivalent of the traditional Python main execution check:
+
+[source,python]
+----
+if __name__ == "__main__":
+    message()
+----
+
+Instead of writing the entire conditional statement, you can pass your function into `name_main()`.
+
+For example, here is a simple function to print "Hello World" when the program is run:
+
+[source,python]
+----
+from pysimplify import name_main
+
+def message():
+    print("Hello World")
+
+name_main(message)
+----
+
+[NOTE]
+====
+This function is intended to simplify the main execution structure of Python scripts. Refer to the implementation when working with functions that require arguments or return values.
+====
+
+== Supported Modules and Packages
+
+Pysimplify incorporates multiple Python modules and external packages to make common programming tasks easier.
+
+=== Platform
+
+The `platform` module provides information about the operating system, Python implementation, and system environment.
+
+Example:
+
+[source,python]
+----
+import platform
+
+print("Operating System:", platform.system())
+print("Python Version:", platform.python_version())
+print("Processor:", platform.processor())
+----
+
+=== NumPy
+
+NumPy is a Python package used for numerical calculations, mathematical operations, and working with arrays.
+
+Example:
+
+[source,python]
+----
+import numpy as np
+
+numbers = np.array([10, 20, 30, 40, 50])
+
+print("Array:", numbers)
+print("Average:", np.mean(numbers))
+print("Maximum:", np.max(numbers))
+print("Minimum:", np.min(numbers))
+----
+
+=== Turtle
+
+The `turtle` module allows users to create graphics and drawings using a virtual turtle.
+
+Example:
+
+[source,python]
+----
+import turtle
+
+screen = turtle.Screen()
+pen = turtle.Turtle()
+
+pen.forward(100)
+pen.left(90)
+pen.forward(100)
+pen.left(90)
+pen.forward(100)
+pen.left(90)
+pen.forward(100)
+
+screen.mainloop()
+----
+
+=== Pyfiglet
+
+Pyfiglet allows users to generate large ASCII text designs directly in the terminal.
+
+Example:
+
+[source,python]
+----
+import pyfiglet
+
+text = pyfiglet.figlet_format("Pysimplify")
+
+print(text)
+----
+
+=== QRCode
+
+The QRCode package allows users to generate QR codes containing text, URLs, and other information.
+
+Example:
+
+[source,python]
+----
+import qrcode
+
+data = "https://github.com/cloudberrypitech/"
+
+qr = qrcode.make(data)
+qr.save("pysimplify_qrcode.png")
+----
+
+=== Subprocess
+
+The `subprocess` module allows Python programs to execute and communicate with external processes.
+
+Example:
+
+[source,python]
+----
+import subprocess
+import sys
+
+result = subprocess.run(
+    [sys.executable, "--version"],
+    capture_output=True,
+    text=True
+)
+
+print(result.stdout or result.stderr)
+----
+
+[WARNING]
+====
+Avoid executing untrusted commands or user-provided input through subprocess. Always validate commands and arguments.
+====
+
+=== Threading
+
+The `threading` module allows multiple threads to execute within the same Python program.
+
+Example:
+
+[source,python]
+----
+import threading
+import time
+
+def task():
+    print("Task started")
+    time.sleep(2)
+    print("Task completed")
+
+thread = threading.Thread(target=task)
+
+thread.start()
+thread.join()
+
+print("Program finished")
+----
+
+[NOTE]
+====
+Threading is particularly useful for I/O-bound operations. Python's Global Interpreter Lock can limit parallel execution of CPU-bound Python code.
+====
+
+== Advantages of Pysimplify
+
+Pysimplify aims to make Python programming more accessible by providing simplified functions and convenient utilities.
+
+Some of its major advantages include:
+
+. **Beginner Friendly:** Reduces repetitive code and makes common operations easier to understand.
+. **Time Saving:** Allows developers to perform certain tasks with fewer lines of code.
+. **Multiple Utilities:** Provides access to several useful Python modules and external packages.
+. **Educational Use:** Can help beginners experiment with Python programming.
+. **Personal Projects:** Useful for small applications, homemade projects, and prototypes.
+. **Expandable:** New commands and functions can be introduced through future updates.
+. **Community Driven:** Development can be influenced by user suggestions and requirements.
+
+== Limitations
+
+Although Pysimplify is designed to make programming easier, it has certain limitations.
+
+. It does not cover every Python function or programming concept.
+. Some functions may provide less flexibility than their standard Python equivalents.
+. External dependencies may need separate installation.
+. Simplified commands can make debugging more difficult if users do not understand their underlying implementation.
+. The package should not be considered a replacement for learning Python fundamentals.
+. Compatibility depends on the Python version and the dependencies supported by the package.
+
+== Error Handling and Troubleshooting
+
+If you encounter an error while using Pysimplify, consider the following solutions.
+
+=== Module Not Found
+
+If Python displays:
+
+[source,text]
+----
+ModuleNotFoundError: No module named 'pysimplify'
+----
+
+Install the package using:
+
+[source,bash]
+----
+pip install pysimplify
+----
+
+=== Package Update Problems
+
+If an older version is installed, try upgrading:
+
+[source,bash]
+----
+python -m pip install --upgrade pysimplify
+----
+
+=== External Dependency Problems
+
+If an external package is missing, install the required dependency separately.
+
+For example:
+
+[source,bash]
+----
+pip install numpy pyfiglet qrcode[pil]
+----
+
+=== Python Environment Problems
+
+If you have multiple Python installations, make sure that you install Pysimplify into the same environment that executes your program.
+
+[source,bash]
+----
+python -m pip show pysimplify
+----
+
+== Security and Best Practices
+
+Pysimplify is intended to make programming more convenient, but developers should still follow standard Python security practices.
+
+* Avoid executing untrusted external commands.
+* Do not store passwords, API keys, or confidential information directly in source code.
+* Keep Pysimplify and its dependencies updated.
+* Validate user input before processing it.
+* Use exception handling when working with files, processes, and external resources.
+* Avoid using simplified functions without understanding their expected inputs and outputs.
+
+[IMPORTANT]
+====
+Pysimplify does not automatically make a Python program secure. Application security remains the responsibility of the developer.
+====
+
+== Future Development
+
+Pysimplify is intended to be an actively expandable Python package.
+
+Future updates may introduce:
+
+* Additional simplified Python functions.
+* More mathematical and scientific utilities.
+* Additional graphical and terminal utilities.
+* Improved error handling.
+* Better compatibility with newer Python versions.
+* Additional educational functions.
+* Performance improvements.
+* Security patches and dependency updates.
+* Community-requested features.
+
+The development roadmap will depend on community feedback, technical feasibility, and project requirements.
+
+== Contributing
+
+Contributions and suggestions are welcome!
+
+If you would like to contribute to Pysimplify, you can:
+
+. Report bugs and unexpected behaviour.
+. Suggest new functions and improvements.
+. Improve documentation and examples.
+. Submit code improvements.
+. Help test the package across different Python environments.
+
+Visit the project repository:
+
+https://github.com/cloudberrypitech/
+
+Before submitting code, make sure that your changes have been tested and that existing functionality remains compatible.
+
+== Frequently Asked Questions
+
+=== Is Pysimplify suitable for beginners?
+
+Yes! Pysimplify is designed to make certain Python operations easier for beginners. However, learning standard Python syntax and programming fundamentals is still recommended.
+
+=== Does Pysimplify replace Python?
+
+No. Pysimplify is a supplementary Python package. It works alongside Python and does not replace the language or its standard libraries.
+
+=== Do I need to install every dependency manually?
+
+Not necessarily. Dependencies declared in the package configuration should be installed automatically by pip. Additional optional dependencies may require separate installation.
+
+=== Can I use Pysimplify for personal projects?
+
+Yes! Pysimplify is intended to be useful for personal, experimental, educational, and homemade projects.
+
+=== Will existing functions change after an update?
+
+The project's intended update policy is to retain existing commands while adding new functionality. However, users should always check release notes for compatibility changes and bug fixes.
+
+== Project Information
+
+[cols="1,3",options="header"]
+|===
+|Property |Information
+
+|Project Name
+|Pysimplify
+
+|Developer
+|Cloudberry Pi Technologies
+
+|Language
+|Python
+
+|Project Type
+|Python Utility Package
+
+|Repository
+|https://github.com/cloudberrypitech/
+
+|Package Manager
+|pip
+
+|Documentation
+|AsciiDoc
+|===
+
+== License
+
+Pysimplify is developed and maintained by Cloudberry Pi Technologies.
+
+Refer to the project's repository for the applicable license terms and conditions.
+
+== Final Words
+
+Pysimplify is built with one primary objective:
+
+[quote]
+____
+Making Python programming simpler, more accessible, and more convenient for everyone.
+____
+
+Whether you are a beginner experimenting with Python for the first time or a developer working on a personal project, Pysimplify aims to reduce repetitive coding and provide convenient utilities.
+
+We hope that Pysimplify makes your Python development experience easier!
+
+*Developed with dedication by Cloudberry Pi Technologies.*

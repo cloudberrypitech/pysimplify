@@ -8,10 +8,13 @@
 :description: README page for Pysimplify python package.
 :email: https://github.com/cloudberrypitech/
 :hardbreaks-option:
+:nofooter:
+:nofootnotes:
 
 == Introduction to [blue]#Pysimplify#
 Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 5 packages including ones such as,
 
+. Platform (prebuilt in python)
 . Numpy (prebuilt in python)
 . Turtle (prebuilt in python)
 . Pyfiglet
@@ -31,6 +34,38 @@ Here's a program which will print `hello world` on your terminal,
 [source, python]
 ====
 from pysimplify import typewrite
+
 typewrite("Hello World") # Print with Standard Duration
 typewrite("Hello World", 0.12) # Print with a specified duration
+====
+
+=== `ifelse()` function
+The ifelse function allows you to easily create a if-else loop without writing multiple lines. The function has 3 parameters, which are `if`, `else` and `requirement`. In the `if` parameter, you can enter a function which should be executed if the `requirement` argument matches, the `else` function is to be entered with a function if the requirement does not match.
+
+Although you would need to store your requirement argument in a seperate variable, and then add the variable into your requirements argument.
+
+Here is a simple function printing True and False for numerical values
+
+[source, python]
+====
+from pysimplify import ifelse
+
+def true(): print("True")
+def false(): print("False")
+
+req = 1 < 2
+ifelse(true, false, req) # Print "True"
+
+req = 1 > 2
+ifelse(true, false, req) # Print "False"
+====
+
+=== `name_main()` function
+The `name_main()` function allows you to create a `if name == __main__:` loop in a single, one line function without writing multiple lines of code, instead, you can just add your function into the function parameters, and you are ready to go.
+For example, here is a simple function to print "hello world" when the program is run.
+[source, python]
+====
+from pysimplify import name_main
+def message(): print("hello world")
+name_main(message)
 ====
