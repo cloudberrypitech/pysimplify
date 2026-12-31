@@ -97,6 +97,7 @@ For example here's a `writefile()` program which writes `hello world` to a file.
 [source, python]
 ====
 from pysimplify import writefile
+
 content = "Hello World"
 writefile(content, "helloworld.txt")
 ====
@@ -106,9 +107,13 @@ To write a multilined file, you can add multiple lines into your variable then i
 [source, python]
 ====
 from pysimplify import writefile
-content = """Hello Github-ers
+
+content = """
+Hello Github-ers
 Hello to the tech enthusiasts,
 the python lovers,
-the explorers!"""
-writefile(content, "hellolong.txt")
+the explorers!
+"""
+
+writefile(content, "hello-long.txt")
 ====
