@@ -86,3 +86,29 @@ from pysimplify import readfile
 variable = readfile("helloworld.txt") # Read Contents and write to a variable
 readfile("helloworld.txt", True) # Read contents and print to terminal
 ====
+
+=== `writefile()` function
+The `writefile` function has a similar functionality like the `readfile` function, only where the function instead of reading a file, writes it. The function has 2 arguments which are `content` and `targetfile`.
+
+The `content` argument is supposed to be filled with a variable containing what you need to put in your file, the `targetfile` argument is where you can enter the filename you want your file to be.
+
+For example here's a `writefile()` program which writes `hello world` to a file.
+
+[source, python]
+====
+from pysimplify import writefile
+content = "Hello World"
+writefile(content, "helloworld.txt")
+====
+
+To write a multilined file, you can add multiple lines into your variable then implement it in your `writefile` function. For example,
+
+[source, python]
+====
+from pysimplify import writefile
+content = """Hello Github-ers
+Hello to the tech enthusiasts,
+the python lovers,
+the explorers!"""
+writefile(content, "hellolong.txt")
+====
