@@ -12,16 +12,17 @@
 :nofootnotes:
 
 == Introduction to [blue]#Pysimplify#
-Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 8 packages including ones such as,
+Pysimplify is a *Python code simplification system*, which allows you to reduce the lines of code in your file. Although the module does not include all aspects of python code snippets and scripts. It does include a minimum of 9 packages including ones such as,
 
 . Platform (prebuilt in python)
 . Numpy (prebuilt in python)
 . Turtle (prebuilt in python)
+. Math (prebuilt in python)
+. Subprocess (prebuilt in python)
+. Threading (prebuilt in python)
 . Pyfiglet
 . QRcode
 . Pyttsx3
-. Subprocess (prebuilt in python)
-. Threading (prebuilt in python)
 
 Excluding external packages and modules, Pysimplify also gives commands for basic python, these commands help students and also beginners to easily learn python without any difficulty. Although simplifying tasks, it is not fully recommended for students as it can also cause unnecessary shortcuts leading to misunderstanding of concepts or lack of basic programming knowledge. However, this will come into use if anyone wants to create a homemade/personal projects.
 
@@ -69,4 +70,19 @@ For example, here is a simple function to print "hello world" when the program i
 from pysimplify import name_main
 def message(): print("hello world")
 name_main(message)
+====
+
+=== `readfile()` function
+The `readfile()` funcition allows you to read any file and return the output into your program, this allows you to minimize the risk of errors and also reduces the amount of time taken to complete one task. This allows you to complete projects faster in a specific timeline.
+
+The readfile function has 2 arguments, `file` and `print`.
+The `file` argument needs a file path from which it can read. The `print` argument is a boolean preset to False, this argument allows you to print the contents of the file without you needing to manually print the file content.
+
+Here is an example of the `readfile` function being implemented.
+
+[source, python]
+====
+from pysimplify import readfile
+variable = readfile("helloworld.txt") # Read Contents and write to a variable
+readfile("helloworld.txt", True) # Read contents and print to terminal
 ====
